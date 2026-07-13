@@ -6,6 +6,11 @@ public class Series extends Titulo{
     private boolean ativa;
     private int minutosPorEpisodio;
 
+    public Series(String nome, int anoDeLancamento) {
+        super(nome, anoDeLancamento);
+    }
+
+
     public int getEpisodios() {
         return episodios;
     }
